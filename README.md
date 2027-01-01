@@ -1,10 +1,12 @@
 <div align="center">
 
-# 🧠 Coding Solutions
+<img src="https://images.weserv.nl/?url=github.com/PushMyCode-HQ.png&w=140&h=140&mask=corners&mrad=28" width="70" height="70" alt="PushMyCode Logo" />
 
-![Total Solved](https://img.shields.io/badge/Total_Solved-62-blue?style=for-the-badge)
-![Streak](https://img.shields.io/badge/Streak-3_days-orange?style=for-the-badge)
-![Last Synced](https://img.shields.io/badge/Last_Synced-14--10--2026-green?style=for-the-badge)
+# Coding Solutions
+
+![Total Solved](https://img.shields.io/badge/Total_Solved-63-blue?style=for-the-badge)
+![Streak](https://img.shields.io/badge/Streak-1_days-orange?style=for-the-badge)
+![Last Synced](https://img.shields.io/badge/Last_Synced-2027--01--01-green?style=for-the-badge)
 
 > 🚀 Auto-synced by [**PushMyCode**](https://github.com/PushMyCode-HQ) — solve it, forget it, it's on GitHub.
 
@@ -16,16 +18,16 @@
 
 | Difficulty | Solved |
 |:---:|:---:|
-| 🟢 Easy | **21** |
+| 🟢 Easy | **22** |
 | 🟡 Medium | **37** |
 | 🔴 Hard | **4** |
-| **Total** | **62** |
+| **Total** | **63** |
 
 ## 🛠️ Languages
 
 | Language | Solutions |
 |:---:|:---:|
-| Java | **51** |
+| Java | **52** |
 | C++ | **11** |
 
 ## 📂 Repository Structure
@@ -38,6 +40,8 @@
 │   └── hard/
 ├── hackerrank/
 ├── codechef/
+├── codeforces/
+├── codingninjas/
 └── gfg/
 ```
 
@@ -45,6 +49,6 @@
 
 <div align="center">
 
-*Last updated: 2026-10-14* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
+*Last updated: 2027-01-01* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
